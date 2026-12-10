@@ -19,8 +19,8 @@ Due to the existing PN junction, there will be a voltage drop. If voltage is app
 When the device is turned on, holes move from emitter to base resulting in a current flow. Due to the sudden increase in charge concentration in the base region, conductivity increases. This causes a drop at base 1. If we further increase the emitter voltage, the device undergoes saturation. Hence UJT has three operating regions: (i) cut-off region, (ii) negative resistance region and (iii) saturation region.
 
 # CIRCUIT DIAGRAM
+<img width="1600" height="1011" alt="WhatsApp Image 2026-12-10 at 08 51 17 (3)" src="https://github.com/user-attachments/assets/f738b58a-dbaa-41e6-af89-84536fab26be" />
 
-<img width="617" height="637" alt="image" src="https://github.com/user-attachments/assets/76075cb3-acfd-43e1-953f-ab7ebae6c3de" />
 
 
 Reference circuit diagram reproduced from the supplied record.
@@ -30,8 +30,8 @@ The UJT equivalent circuit consists of the inter-base resistance RBB divided int
 
 # UJT CHARACTERISTIC CURVE
 The emitter characteristic is plotted between emitter voltage VE and emitter current IE. The curve contains the cut-off region, peak point, negative resistance region, valley point and saturation region. Reference model graph from the supplied record.
+<img width="1599" height="1003" alt="WhatsApp Image 2026-12-10 at 08 51 17 (2)" src="https://github.com/user-attachments/assets/a59fcdf2-8ceb-4a8e-9b4f-a0efe82db3ec" />
 
-<img width="581" height="405" alt="image" src="https://github.com/user-attachments/assets/d84762a1-34cc-401c-a96e-64787d974624" />
 
 # PROCEDURE
 1. Set up the circuit as shown in the circuit diagram.
@@ -47,12 +47,14 @@ Therefore, η = (VP − VD) / VBB
 Find the value of VP from the graph and calculate η. Similarly, determine the intrinsic stand-off ratio for all values of VBB.
 
 # OBSERVATION
-<img width="602" height="646" alt="image" src="https://github.com/user-attachments/assets/144566e1-288f-41a9-b53a-d58720ba41f4" />
+<img width="1600" height="1031" alt="WhatsApp Image 2026-12-10 at 08 51 17 (1)" src="https://github.com/user-attachments/assets/264001c3-a6d2-4432-8179-5954ba0c2a30" />
+
 
 			
 # CALCULATION
 
-<img width="315" height="527" alt="image" src="https://github.com/user-attachments/assets/8f7ca1be-f105-4ce6-9766-5a0c0d37c5ed" />
+<img width="1600" height="1027" alt="WhatsApp Image 2026-12-10 at 08 51 17" src="https://github.com/user-attachments/assets/c7be86a4-1afb-42de-b703-b49b96adb644" />
+
 
 
 # RESULT
