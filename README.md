@@ -19,7 +19,8 @@ Due to the existing PN junction, there will be a voltage drop. If voltage is app
 When the device is turned on, holes move from emitter to base resulting in a current flow. Due to the sudden increase in charge concentration in the base region, conductivity increases. This causes a drop at base 1. If we further increase the emitter voltage, the device undergoes saturation. Hence UJT has three operating regions: (i) cut-off region, (ii) negative resistance region and (iii) saturation region.
 
 # CIRCUIT DIAGRAM
-<img width="1600" height="1011" alt="WhatsApp Image 2026-12-10 at 08 51 17 (3)" src="https://github.com/user-attachments/assets/f738b58a-dbaa-41e6-af89-84536fab26be" />
+<img width="1599" height="899" alt="WhatsApp Image 2026-12-11 at 10 23 53" src="https://github.com/user-attachments/assets/934af210-9622-42c8-ba9c-ff0cc8fa855f" />
+
 
 
 
@@ -30,7 +31,8 @@ The UJT equivalent circuit consists of the inter-base resistance RBB divided int
 
 # UJT CHARACTERISTIC CURVE
 The emitter characteristic is plotted between emitter voltage VE and emitter current IE. The curve contains the cut-off region, peak point, negative resistance region, valley point and saturation region. Reference model graph from the supplied record.
-<img width="1599" height="1003" alt="WhatsApp Image 2026-12-10 at 08 51 17 (2)" src="https://github.com/user-attachments/assets/a59fcdf2-8ceb-4a8e-9b4f-a0efe82db3ec" />
+<img width="1599" height="899" alt="WhatsApp Image 2026-12-11 at 10 24 36" src="https://github.com/user-attachments/assets/1823cd42-8ebe-4af3-a1aa-786c105cf9c9" />
+
 
 
 # PROCEDURE
@@ -47,17 +49,21 @@ Therefore, η = (VP − VD) / VBB
 Find the value of VP from the graph and calculate η. Similarly, determine the intrinsic stand-off ratio for all values of VBB.
 
 # OBSERVATION
-<img width="1600" height="1031" alt="WhatsApp Image 2026-12-10 at 08 51 17 (1)" src="https://github.com/user-attachments/assets/264001c3-a6d2-4432-8179-5954ba0c2a30" />
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/8af0cacc-886e-4720-b167-5be814312c0d" />
+
 
 
 			
 # CALCULATION
 
-<img width="1600" height="1027" alt="WhatsApp Image 2026-12-10 at 08 51 17" src="https://github.com/user-attachments/assets/c7be86a4-1afb-42de-b703-b49b96adb644" />
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/bc782829-899c-435f-a6ac-701f5df55f28" />
+
 
 
 
 # RESULT
+<img width="1599" height="899" alt="WhatsApp Image 2026-12-11 at 10 24 41" src="https://github.com/user-attachments/assets/65bb0f9f-3f86-46b4-91f9-8126b8d39a17" />
+
 The characteristics of UJT were plotted and the intrinsic stand-off ratio was found.
 Intrinsic stand-off ratio, η = 0.56
 Peak voltage, VP = 3.3 V
